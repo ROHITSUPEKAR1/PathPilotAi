@@ -1,0 +1,9 @@
+Trying gemini-2.0-flash-lite...
+FAILED gemini-2.0-flash-lite: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent: [429 To
+Trying gemini-2.5-flash...
+SUCCESS with gemini-2.5-flash: ```json
+[
+  {
+    "title": "Software Developer",
+    "score": 90,
+    "description": "Designing, developing, testing, and deploying software applications across various platforms (web, mobile, desktop
